@@ -1,5 +1,5 @@
-# COL106 Long Assignment 1 : Time-Travelling File System
-Submitted by Sidharth Valsan [2024MT10433] on 11 September 2025.
+# Git-Inspired Version Control System
+[Data Structures and Algorithms | C++]
 
 ## Introduction
 
